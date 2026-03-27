@@ -3,6 +3,7 @@ import { useState, useEffect } from "react";
 import Login from "./components/Login";
 import Dashboard from "./components/Dashboard";
 import axios from "axios";
+import Database from "./components/Database";
 function App() {
   const [isLoggedIn, setIsLoggedIn] = useState(null);
 
@@ -21,8 +22,8 @@ function App() {
       <Routes>
         <Route path="/" element={<Login setLoggedIn={setIsLoggedIn} />} />
         <Route
-          path="/dashboard"
-          element={isLoggedIn ? <Dashboard /> : <Navigate to="/" />}
+          path="/database"
+          element={isLoggedIn ? <Database /> : <Navigate to="/" />}
         />
       </Routes>
     </BrowserRouter>

@@ -9,6 +9,17 @@ export default function Table({ data = [], columns = [] }) {
     setPage(1);
   }, [data]);
 
+//   useEffect(() => {
+//     axios
+//       axios
+//   .get("http://localhost:3001/api/dashboard", {
+//     withCredentials: true,
+//   })
+//   .then((res) => {
+//     setData(res.data.data); // 👈 important change
+//   });
+//   }, []);
+
   const totalPages = Math.max(1, Math.ceil(data.length / ROWS_PER_PAGE));
   const start = (page - 1) * ROWS_PER_PAGE;
   const slice = data.slice(start, start + ROWS_PER_PAGE);

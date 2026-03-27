@@ -30,12 +30,12 @@ export default function Login({ setLoggedIn }) {
 
   return (
     <div>
-      <h2>Enter Password</h2>
+      <h2 className="text-2xl font-bold color-white">Enter Password</h2>
       <input
         type="password"
         onChange={(e) => setPassword(e.target.value)}
       />
-      <button onClick={handleLogin}>Login</button>
+      <button className="border-2 border-gray-300 rounded-md p-2" onClick={handleLogin}>Login</button>
     </div>
   );
 }
